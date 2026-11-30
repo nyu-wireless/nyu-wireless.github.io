@@ -11,14 +11,8 @@ main:
   - title: "News"
     url: /news/
   - title: "Publications & Software"
-    children:
-      - title: "Publications"
-        url: https://nyupublication-frosty-lake-3743.fly.dev/library
-      - title: "NYUSIM"
-        url: https://wireless.engineering.nyu.edu/nyusim/
-      - title: "Wireless Nerd"
-        url: https://wirelessnerd.org/
+    url: /publications/
   - title: "Events"
     url: /events/
-  - title: "Industrial Affiliates"
-    url: https://wireless.engineering.nyu.edu/industrial-affiliate-access-portal/
+  - title: "Join NYU WIRELESS"
+    url: /join/
