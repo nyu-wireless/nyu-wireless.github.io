@@ -15,9 +15,12 @@ layout: default
       <h1>{{ ev.title }}{% if page.heading %}<span class="event-heading">{{ page.heading }}</span>{% endif %}</h1>
       {% if page.hero_photo %}<p>{{ ev.tagline }}</p>{% endif %}
       <p class="hero-meta">{{ ev.address }}</p>
+      {% assign rsvps = ev.sessions | where_exp: "s", "s.rsvp_url" %}
+      {% if rsvps.size > 0 %}
       <div class="btn-row event-rsvp">
-        {% for s in ev.sessions %}<a class="btn {% if forloop.first %}btn-white{% else %}btn-ghost{% endif %}" href="{{ s.rsvp_url }}">{{ s.rsvp_label }} &#8599;</a>{% endfor %}
+        {% for s in rsvps %}<a class="btn {% if forloop.first %}btn-white{% else %}btn-ghost{% endif %}" href="{{ s.rsvp_url }}">{{ s.rsvp_label }} &#8599;</a>{% endfor %}
       </div>
+      {% endif %}
     </div>
     {% if page.hero_photo %}
     <figure class="hero-photo">
