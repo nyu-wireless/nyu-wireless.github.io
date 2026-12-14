@@ -20,7 +20,9 @@ description: "The NYU WIRELESS board meeting and open house, November 3, 2026, a
       <li><span>Register by</span><span>{{ ev.register_by }}</span></li>
     </ul>
     {% if s.note %}<p class="credit">{{ s.note }}</p>{% endif %}
-    <div class="btn-row event-card-btn"><a class="btn btn-primary" href="{{ s.rsvp_url }}">{{ s.rsvp_label }} &#8599;</a></div>
+    {% if s.slides_image %}<a href="{{ s.slides_url }}"><img src="{{ s.slides_image | relative_url }}" alt="{{ s.slides_image_alt }}" style="display:block; width:100%; height:auto; border-radius:10px; border:1px solid var(--line); margin:4px 0 18px;"></a>{% endif %}
+    {% if s.slides_url %}<div class="btn-row event-card-btn"><a class="btn btn-primary" href="{{ s.slides_url }}">{{ s.slides_label }} &#8599;</a></div>{% endif %}
+    {% if s.slides_note %}<p class="credit">{{ s.slides_note }}</p>{% endif %}
   </article>
   {% endfor %}
 </div>

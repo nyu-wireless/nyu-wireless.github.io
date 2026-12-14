@@ -36,6 +36,12 @@ sessions:
     rsvp_label: "Affiliate RSVP"
     rsvp_url: "https://docs.google.com/forms/d/103rAfmksp6zDc_eR7YB4atuMFX9Oqw_raKEJ1opb9y8/viewform"
     note: "Affiliates registered for the board meeting do not need to register separately for the open house."
+    # Optional: a link to the slides, shown as a picture of the first slide and a second button, with a note under it
+    slides_label: "Board meeting slides"
+    slides_url: "https://www.dropbox.com/scl/fo/520nlgt84jdj9h9w22k7r/AGLQe8H_uMNzGk-RKyKxGag?rlkey=4hecf2x239plj6jm0xo8vd07m&st=fphiwmja&dl=0"
+    slides_note: "Password required. Affiliates can request it at info@nyuwireless.com."
+    slides_image: /assets/images/events/board-meeting-2026-slides.jpg
+    slides_image_alt: "Title slide of the NYU WIRELESS Board Meeting, November 3, 2026, over a violet-tinted photo of the Brooklyn Bridge"
   - name: "Open House"
     time: "3:00pm ET"
     place: "370 Jay Street, 9th floor"
